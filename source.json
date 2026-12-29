@@ -1,0 +1,26 @@
+{
+  "name": "Canada · Protein exports Comtrade",
+  "hosts": [
+    "comtradeapi.un.org"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "ca_protein_exports_comtrade",
+      "args": [
+        "--csv-only"
+      ],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "CA_PROTEIN_EXPORTS_MONTHLY.csv"
+        ],
+        "assets": []
+      },
+      "required": [
+        "CA_PROTEIN_EXPORTS_MONTHLY.csv"
+      ]
+    }
+  ]
+}
