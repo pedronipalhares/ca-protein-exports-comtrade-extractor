@@ -12,7 +12,7 @@ Compare Canadian protein exports by destination and customs category. Check net 
 
 1. [ca_protein_exports_comtrade](extractors/ca_protein_exports_comtrade.py) runs with `--csv-only` → `CA_PROTEIN_EXPORTS_MONTHLY.csv`.
 
-**Implementation guide** — [`parse_records()`](extractors/ca_protein_exports_comtrade.py#L111) · [`save_to_csv()`](extractors/ca_protein_exports_comtrade.py#L144) · [`extract()`](extractors/ca_protein_exports_comtrade.py#L154) · [`run()`](extractors/ca_protein_exports_comtrade.py#L168)
+**Implementation guide** — [`parse_records()`](extractors/ca_protein_exports_comtrade.py#L112) · [`save_to_csv()`](extractors/ca_protein_exports_comtrade.py#L145) · [`extract()`](extractors/ca_protein_exports_comtrade.py#L155) · [`run()`](extractors/ca_protein_exports_comtrade.py#L169)
 
 ## Installation
 
@@ -29,6 +29,8 @@ python -m pip install -r requirements.txt
 ## Access and configuration
 
 The code does not require an API key. Access remains subject to the source provider’s terms and availability.
+
+For a shorter first download set `COMTRADE_START=2026-09` in the environment. The default start is 2016-01. Use a fresh output folder when comparing different backfill windows. Monthly requests are subject to Comtrade quotas.
 
 ## Run and verify
 

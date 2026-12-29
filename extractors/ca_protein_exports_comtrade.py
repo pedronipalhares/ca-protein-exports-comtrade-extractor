@@ -43,6 +43,7 @@ Usage:
     python extractors/ca_protein_exports_comtrade.py              # pipeline entry (CSV + offline_io hook)
 """
 import logging
+import os
 import sys
 from pathlib import Path
 
@@ -57,7 +58,7 @@ logger = logging.getLogger(__name__)
 
 FILENAME = "CA_PROTEIN_EXPORTS_MONTHLY.csv"
 REPORTER = 124
-START = "2016-01"
+START = os.getenv("COMTRADE_START", "2016-01")
 
 # hs6 -> (species, product, cut_group, state)
 PRODUCTS = {
